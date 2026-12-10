@@ -399,10 +399,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@navikt/ds-css@npm:^8.19.2":
-  version: 8.19.2
-  resolution: "@navikt/ds-css@npm:8.19.2"
-  checksum: 10c0/6a4d4f7fe941471132999d7cedc29edb31de89c6c5455036b13a7f3dfdab1a5df397f56affb4d178133706215dd4771e5b4c33d159a330b6d6df0a592b5f7010
+"@navikt/ds-css@npm:^8.24.0":
+  version: 8.24.0
+  resolution: "@navikt/ds-css@npm:8.24.0"
+  checksum: 10c0/f7bfa248ce69f2c47c779ab8eb7788b645816cd0b6ffc3c362d2c6f7ce5459e89e8135dd6c0c63e6072095d5763e18df77bffe3828278b72e20da84d18d9abb6
   languageName: node
   linkType: hard
 
@@ -2467,7 +2467,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "smart-on-fhir-validator@workspace:."
   dependencies:
-    "@navikt/ds-css": "npm:^8.19.2"
+    "@navikt/ds-css": "npm:^8.24.0"
     "@navikt/ds-tailwind": "npm:^8.17.2"
     "@tailwindcss/postcss": "npm:^4.3.3"
     "@types/fhir": "npm:^0.0.44"
