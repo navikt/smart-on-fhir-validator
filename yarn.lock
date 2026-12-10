@@ -1509,10 +1509,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hono@npm:^4.13.11":
-  version: 4.13.11
-  resolution: "hono@npm:4.13.11"
-  checksum: 10c0/1052fbe5f45d0041828222597247fadb8283147cbf2c1ec930d525393f3bf4e2600f7190c4890c1a9cc97b6e1abd2287fc28ab37ac1988eda079f2b4deac71bb
+"hono@npm:^4.13.23":
+  version: 4.13.23
+  resolution: "hono@npm:4.13.23"
+  checksum: 10c0/560fd07de058f96b3215db38dbd5849d3066782f45862b534c4396b68099ab496ed82cb6a0549d52110b8266206fef71119cdcaf302b67c2ccc9e31dca6beab7
   languageName: node
   linkType: hard
 
@@ -2476,7 +2476,7 @@ __metadata:
     "@types/react-dom": "npm:^19.3.0"
     "@vitest/coverage-v8": "npm:5.0.2"
     clsx: "npm:^2.1.1"
-    hono: "npm:^4.13.11"
+    hono: "npm:^4.13.23"
     jose: "npm:^6.2.12"
     next: "npm:16.3.8"
     next-logger: "npm:^5.0.2"
